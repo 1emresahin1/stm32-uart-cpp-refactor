@@ -65,12 +65,16 @@ Both directions, PC to STM32 and STM32 to PC, use the same binary frame format:
 
 ## Build
 
-Requires a C++20 compatible ARM toolchain, such as arm-none-eabi-g++.
+The project is built using the STM32 VS Code / CMake workflow.
 
-```
-cmake -B build -G Ninja
-cmake --build build
-```
+Typical workflow:
+
+1. Open the project folder in VS Code.
+2. Press Ctrl + Shift + P.
+3. Select CMake: Build.
+4. Choose the desired build preset/configuration if prompted.
+
+The project requires a C++20 compatible ARM toolchain, such as arm-none-eabi-g++.
 
 ## Flash
 

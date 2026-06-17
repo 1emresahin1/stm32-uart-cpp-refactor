@@ -1,0 +1,8 @@
+# Exclude STM32 HAL driver files from GitHub language statistics
+Drivers/** linguist-vendored
+
+# Treat CubeMX generated files as generated code
+Core/** linguist-generated
+
+# Treat startup assembly as generated/support code
+startup_stm32f303xe.s linguist-generated
