@@ -1,0 +1,40 @@
+# Build folders
+build/
+Debug/
+Release/
+
+# STM32Cube generated temporary files
+mx.scratch/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Object/dependency files
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+
+# Firmware outputs
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+
+# IDE/editor local files
+.vscode/
+.settings/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
