@@ -7,4 +7,5 @@ namespace board {
     void initialize();
     IComm& comm();
     ILed& led();
+    ILed& statusLed();
 }

@@ -32,6 +32,8 @@ set(MX_Application_Src
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Platform/Src/Stm32UartPort.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Platform/Src/LedController.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../App/Src/AppTasks.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../App/Src/UartTask.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../App/Src/HeartbeatTask.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/freertos.c
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/stm32f3xx_it.c
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Src/stm32f3xx_hal_msp.c

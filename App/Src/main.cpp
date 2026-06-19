@@ -1,11 +1,8 @@
-#include "FreeRTOS.h"
-#include "task.h"
-
-#include <array>
-#include <cstdint>
-
 #include "board.hpp"
 #include "AppTasks.hpp"
+
+#include "FreeRTOS.h"
+#include "task.h"
 
 int main()
 {
