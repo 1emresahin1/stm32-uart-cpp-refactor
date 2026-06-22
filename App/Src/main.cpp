@@ -1,32 +1,18 @@
 #include "board.hpp"
-#include "CommandParser.hpp"
-#include "CommandHandler.hpp"
+#include "AppTasks.hpp"
 
-#include <array>
-#include <cstdint>
+#include "FreeRTOS.h"
+#include "task.h"
 
 int main()
 {
     board::initialize();
 
-    IComm& uart = board::comm();
-    ILed& led = board::led();
-    CommandParser parser{};
-    CommandHandler handler{uart, led};
+    app::startTasks();
 
-    const std::array<std::uint8_t, 7> welcome = {'R','E','A','D','Y','\r','\n'};
-    uart.send(welcome);
+    vTaskStartScheduler();
 
-    while(1)
+    while (true)
     {
-        std::array<std::uint8_t, 1> buf{};
-        if (!uart.receive(buf, 1)) {
-            continue;
-        }
-
-        if (parser.feed(buf[0])) {
-            handler.execute(parser.getCommand());
-            parser.reset();
-        }
     }
 }

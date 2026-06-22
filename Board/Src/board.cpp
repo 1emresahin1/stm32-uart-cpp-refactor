@@ -4,6 +4,7 @@
  */
 
 #include "board.hpp"
+#include "ILed.hpp"
 #include "Stm32UartPort.hpp"
 #include "LedController.hpp"
 #include "main.h"
@@ -46,6 +47,12 @@ ILed& led()
 {
     static LedController instance(*LD1_GPIO_Port, LD1_Pin);
     return instance;
+}
+
+ILed& statusLed()
+{
+  static LedController instance(*LD2_GPIO_Port, LD2_Pin);
+  return instance; 
 }
 
 }
